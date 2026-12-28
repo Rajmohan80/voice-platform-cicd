@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- secret guards ---
+.env
+.env.*
+*.tfvars
+*.tfvars.json
+*.tfstate
+*.tfstate.*
+.terraform/
+*.pem
+*.key
+*.crt
+*.p12
+*.tgz
+*-key.json
+credentials*.json
+audit.log
