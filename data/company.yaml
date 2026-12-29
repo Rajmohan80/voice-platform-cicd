@@ -1,0 +1,12 @@
+# TechRetail demo company: global standards used by the validator.
+# All numbers in this repo are fictional or placeholders. Never put a real DID here.
+company: TechRetail
+prefix: TR
+default_language: en-US
+
+limits:
+  # Trial sandbox has two real agent users. Sites that deploy to the sandbox
+  # may not plan more agents than this.
+  sandbox_max_agents: 2
+  slo_answer_seconds: { min: 5, max: 120 }
+  slo_target_pct: { min: 50, max: 99 }

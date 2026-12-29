@@ -1,0 +1,6 @@
+# An agent belongs to one site and may only join teams at that site.
+agents:
+  - { user: user1,      site: US1, teams: [TR_US1_Support_Team] }
+  - { user: user2,      site: US1, teams: [TR_US1_Sales_Team] }
+  - { user: lon-agent1, site: LON, teams: [TR_LON_Support_Team] }
+  - { user: hyd-agent1, site: HYD, teams: [TR_HYD_Support_Team] }

@@ -1,0 +1,19 @@
+# The timezone must match the site's timezone in sites.yaml.
+business_hours:
+  - name: TR_US1_Hours
+    site: US1
+    timezone: America/New_York
+    schedule:
+      - { days: [mon, tue, wed, thu, fri], open: "09:00", close: "17:00" }
+
+  - name: TR_LON_Hours
+    site: LON
+    timezone: Europe/London
+    schedule:
+      - { days: [mon, tue, wed, thu, fri], open: "08:30", close: "17:30" }
+
+  - name: TR_HYD_Hours
+    site: HYD
+    timezone: Asia/Kolkata
+    schedule:
+      - { days: [mon, tue, wed, thu, fri, sat], open: "09:00", close: "18:00" }

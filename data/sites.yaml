@@ -1,0 +1,23 @@
+# deploy: sandbox        = created in the Webex sandbox by the pipeline
+# deploy: validate-only  = checked by CI, never sent to Webex
+sites:
+  - code: US1
+    name: TechRetail US1
+    webex_location: Site1
+    country: US
+    timezone: America/New_York
+    deploy: sandbox
+
+  - code: LON
+    name: TechRetail London
+    webex_location: London
+    country: GB
+    timezone: Europe/London
+    deploy: validate-only
+
+  - code: HYD
+    name: TechRetail Hyderabad
+    webex_location: Hyderabad
+    country: IN
+    timezone: Asia/Kolkata
+    deploy: validate-only

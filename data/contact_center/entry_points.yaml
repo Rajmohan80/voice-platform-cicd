@@ -1,0 +1,32 @@
+entry_points:
+  - name: TR_US1_Support_EP
+    site: US1
+    channel: voice
+    dids: ["${SANDBOX_DID_MAIN}"]
+    flow: TR_US1_Support_Flow
+    queue: TR_US1_Support_Q
+    business_hours: TR_US1_Hours
+
+  - name: TR_US1_Sales_EP
+    site: US1
+    channel: voice
+    dids: ["${SANDBOX_DID_SECOND}"]
+    flow: TR_US1_Sales_Flow
+    queue: TR_US1_Sales_Q
+    business_hours: TR_US1_Hours
+
+  - name: TR_LON_Support_EP
+    site: LON
+    channel: voice
+    dids: ["+442079460101"]
+    flow: TR_LON_Support_Flow
+    queue: TR_LON_Support_Q
+    business_hours: TR_LON_Hours
+
+  - name: TR_HYD_Support_EP
+    site: HYD
+    channel: voice
+    dids: ["+914000000101"]
+    flow: TR_HYD_Support_Flow
+    queue: TR_HYD_Support_Q
+    business_hours: TR_HYD_Hours

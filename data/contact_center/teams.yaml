@@ -1,0 +1,5 @@
+teams:
+  - { name: TR_US1_Support_Team, site: US1 }
+  - { name: TR_US1_Sales_Team,   site: US1 }
+  - { name: TR_LON_Support_Team, site: LON }
+  - { name: TR_HYD_Support_Team, site: HYD }

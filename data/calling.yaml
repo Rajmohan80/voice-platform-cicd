@@ -1,0 +1,14 @@
+# Webex Calling layer: number inventory and users.
+# ${SANDBOX_DID_MAIN} and ${SANDBOX_DID_SECOND} are the two real sandbox numbers.
+# They are filled in at deploy time from GitHub secrets, never written here.
+numbers:
+  - { did: "${SANDBOX_DID_MAIN}",   site: US1, assigned_to: TR_US1_Support_EP }
+  - { did: "${SANDBOX_DID_SECOND}", site: US1, assigned_to: TR_US1_Sales_EP }
+  - { did: "+442079460101",         site: LON, assigned_to: TR_LON_Support_EP }
+  - { did: "+914000000101",         site: HYD, assigned_to: TR_HYD_Support_EP }
+
+users:
+  - { id: user1,      display_name: "User1 Agent1",   site: US1, extension: 1001 }
+  - { id: user2,      display_name: "User2 Agent2",   site: US1, extension: 1002 }
+  - { id: lon-agent1, display_name: "London Agent1",  site: LON, extension: 2001 }
+  - { id: hyd-agent1, display_name: "Hyderabad Agent1", site: HYD, extension: 3001 }
