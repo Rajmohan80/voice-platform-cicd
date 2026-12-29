@@ -1,0 +1,19 @@
+# Numbering plan: one DID block and one extension block per site.
+# US1 uses the reserved US fiction range 555-0100 to 555-0199.
+# LON uses the UK drama range 020 7946 0xxx.
+# HYD numbers are placeholders only and are never dialled (validate-only site).
+sites:
+  US1:
+    did_ranges:
+      - { from: "+12025550100", to: "+12025550149" }
+    extension_range: { from: 1000, to: 1099 }
+
+  LON:
+    did_ranges:
+      - { from: "+442079460100", to: "+442079460149" }
+    extension_range: { from: 2000, to: 2099 }
+
+  HYD:
+    did_ranges:
+      - { from: "+914000000100", to: "+914000000149" }
+    extension_range: { from: 3000, to: 3099 }

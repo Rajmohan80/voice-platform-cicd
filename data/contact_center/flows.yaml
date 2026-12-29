@@ -1,0 +1,7 @@
+# status: planned (not built yet) | draft | published
+# Flow definitions themselves are exported from Webex later; this is the registry.
+flows:
+  - { name: TR_US1_Support_Flow, site: US1, status: planned, queue: TR_US1_Support_Q }
+  - { name: TR_US1_Sales_Flow,   site: US1, status: planned, queue: TR_US1_Sales_Q }
+  - { name: TR_LON_Support_Flow, site: LON, status: planned, queue: TR_LON_Support_Q }
+  - { name: TR_HYD_Support_Flow, site: HYD, status: planned, queue: TR_HYD_Support_Q }

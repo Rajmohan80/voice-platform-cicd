@@ -1,0 +1,26 @@
+# To request a new queue, add an entry here and open a pull request.
+# CI checks the name, the site, the teams and the service-level target.
+queues:
+  - name: TR_US1_Support_Q
+    site: US1
+    routing: longest_available_agent
+    teams: [TR_US1_Support_Team]
+    slo: { answer_within_seconds: 30, target_pct: 80 }
+
+  - name: TR_US1_Sales_Q
+    site: US1
+    routing: longest_available_agent
+    teams: [TR_US1_Sales_Team]
+    slo: { answer_within_seconds: 20, target_pct: 85 }
+
+  - name: TR_LON_Support_Q
+    site: LON
+    routing: longest_available_agent
+    teams: [TR_LON_Support_Team]
+    slo: { answer_within_seconds: 30, target_pct: 80 }
+
+  - name: TR_HYD_Support_Q
+    site: HYD
+    routing: longest_available_agent
+    teams: [TR_HYD_Support_Team]
+    slo: { answer_within_seconds: 30, target_pct: 80 }
