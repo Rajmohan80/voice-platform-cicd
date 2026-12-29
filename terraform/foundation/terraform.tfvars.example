@@ -1,0 +1,2 @@
+# Copy to terraform.tfvars (which git ignores) if you prefer a file over environment variables.
+project_id = "your-project-id"
