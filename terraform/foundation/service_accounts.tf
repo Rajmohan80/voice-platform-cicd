@@ -15,6 +15,8 @@ locals {
     "roles/secretmanager.admin",
     "roles/run.admin",
     "roles/datastore.owner",
+    "roles/viewer",
+    "roles/iam.securityReviewer",
   ]
 }
 
