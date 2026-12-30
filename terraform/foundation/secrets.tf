@@ -6,6 +6,9 @@ locals {
     "webex-client-secret",
     "webex-refresh-token",
     "acp-api-token",
+    "webex-bot-token",
+    "webex-webhook-secret",
+    "github-bot-token",
   ]
 }
 
