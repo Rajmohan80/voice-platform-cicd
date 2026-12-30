@@ -31,7 +31,7 @@ _token_cache = {"value": None, "expires": 0.0}
 
 
 def env(name):
-    return os.environ.get(name, "")
+    return os.environ.get(name, "").strip()
 
 
 def http_json(method, url, headers=None, body=None, form=None, timeout=20):
