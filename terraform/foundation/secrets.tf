@@ -9,6 +9,7 @@ locals {
     "webex-bot-token",
     "webex-webhook-secret",
     "github-bot-token",
+    "wxcc-org-id",
   ]
 }
 
