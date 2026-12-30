@@ -27,7 +27,7 @@ resource "google_cloud_run_v2_service" "agent" {
     }
 
     containers {
-      image = "asia-south1-docker.pkg.dev/${var.project_id}/voice-platform/agent:v2"
+      image = "asia-south1-docker.pkg.dev/${var.project_id}/voice-platform/agent:v3"
 
       resources {
         cpu_idle = true
