@@ -17,6 +17,7 @@ resource "google_cloud_run_v2_service" "agent" {
       image = "asia-south1-docker.pkg.dev/${var.project_id}/voice-platform/agent:v1"
 
       resources {
+        cpu_idle = true
         limits = {
           cpu    = "1"
           memory = "256Mi"
