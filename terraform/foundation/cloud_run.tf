@@ -27,6 +27,11 @@ resource "google_cloud_run_v2_service" "agent" {
   }
 
   depends_on = [google_project_service.enabled]
+
+  # Google fills in a service-level scaling block itself; ignore that harmless noise.
+  lifecycle {
+    ignore_changes = [scaling]
+  }
 }
 
 # The address of the service. No public access is granted: callers need a login.
